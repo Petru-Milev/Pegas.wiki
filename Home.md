@@ -6,7 +6,7 @@ This is a small piece of code written in Python and BASH which is numerically ca
 
 I developed this code during my semester at Wrocław University of Science and Technology, Wrocław, Poland. Specifically May-June 2023. 
 
-Author: Petru Milev 
+Author: Petru Milev <br>
 Scientific Advisor: Ph.D., D.Sc. Robert Zaleśny from Wrocław University of Science and Technology. 
 
 My email: petia.md36@gmail.com
