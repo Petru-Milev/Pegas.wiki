@@ -11,5 +11,14 @@ Scientific Advisor: Ph.D., D.Sc. Robert Zaleśny from Wrocław University of Sci
 
 My email: petia.md36@gmail.com
 
+Bibliography:
 
+1. A generalized Romberg differentiation procedure for calculation of hyperpolarizabilities. THEOCHEM 847, 39–46. (2007)
+doi: https://doi.org/10.1016/j.theochem.2007.08.028
+
+2. Calculation of the nonlinear optical properties of molecules. J. Comput. Chem., 11: 82-87 (1990): 
+doi: https://doi.org/10.1002/jcc.540110110
+
+3. An efficient ab initio method for computing infrared and Raman intensities: Application to ethylene. J. Chem. Phys., 70, 2014–2016 (1979)
+doi: https://doi.org/10.1063/1.437627
 
