@@ -18,4 +18,19 @@ At this point we have folders for each atom, where this atom is displaced along 
 10. Running a script to get the normal modes, and reduced masses from the fchk file. (_get_vibr_modes.sh_ and _get_miu_for_nm_calc.sh_). 
 11. Running a Python script to get the $\frac{\delta \mu_i}{\delta Q_n}$ (_calc_du_dQ.py_)
 
-At this point the program completed to run. And we have numerical IR intensities, as well as analytical values for comparison. 
+At this point the program completed to run. And we have numerical IR intensities, as well as analytical values for comparison.
+
+# File system 
+
+There are multiple different folders in this program: 
+
+* electric_field - containing scripts for generating electric field and files corresponding to electric field
+* geometries - folder with input geometries
+* input_geometries - folder were all data is saved during the execution of program. Input geometry needs to be copied in this folder. 
+* python_dir - folder with python scripts used
+* scripts - folder with bash scripts used 
+* results - all results are saved in this folder after the execution of the program. 
+* **main.job** - file submitted to slurm batch system
+* interactive.job - file to be run during an interactive job (srun). (rudimentary file) 
+* main.sh - file to be run if gaussian is installed to the computer (not ready yet) <br> 
+The rest files/folder are auxiliary files.
